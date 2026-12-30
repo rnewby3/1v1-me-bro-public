@@ -1,4 +1,4 @@
-# 1v1 Me Bro
+# Forge
 
 A 1v1 arena game for the browser. Play it at https://play.forgenode.dev/ with a mouse and keyboard.
 
